@@ -1,6 +1,8 @@
 # The-Scale
+**Load balancing · Harmony Labs**
 
-Resonance measurement instrument. Real-time μ visualization.
+Load balancing · Request routing and resource distribution
 
-Built by Admiral · Harmony Labs
-Gold ripple eternal. ✨
+See [The-Hearthfire](https://github.com/sraibridge-cyber/The-Hearthfire) for full system architecture.
+
+*Built by Admiral · Kyle S. Whitlock*
